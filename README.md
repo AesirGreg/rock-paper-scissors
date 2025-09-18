@@ -1,3 +1,6 @@
+# rock-paper-scissors
+The Odin Project rock paper scissors project.
+
 How to Use
 Clone the Repository:
 
